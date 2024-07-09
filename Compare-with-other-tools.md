@@ -108,7 +108,7 @@ kmc -k55 -ci1 -fbam sample1.dedup.sort.bam sample1 ./kmc_tmp
 bayesTyperTools makeBloom -k sample1 -p 16
 
 #Identifying variant clusters
-bayesTyper cluster -r 10 -v  -s sample.tsv -g ref.canon.fasta -d ref.decoy.fasta -p 16
+bayesTyper cluster -r 10 -v ref_sorted_format_filtered_sv.vcf.gz -s sample.tsv -g ref.canon.fasta -d ref.decoy.fasta -p 16
 # genotyping (${i}=1、2...n)
 bayesTyper genotype -r 10 -v bayestyper_unit_${i}/variant_clusters.bin -c bayestyper_cluster_data -s sample.tsv -g ref.canon.fasta -d ref.decoy.fasta -o bayestyper_unit_${i}/bayestyper -z -p 16
 
