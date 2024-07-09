@@ -1,4 +1,5 @@
-### This page documents all code information used to compare genotyping performance with SVLearn. The software included in the comparison is [Paragraph](https://github.com/Illumina/paragraph/releases/tag/v2.4a), [GraphTyper2](https://github.com/DecodeGenetics/graphtyper/releases/tag/v2.7.5), [BayesTyper](https://github.com/bioinformatics-centre/BayesTyper/releases/tag/v1.5), and [SVTyper](https://github.com/hall-lab/svtyper/releases/tag/v0.7.1).
+### 
+This page documents all code information used to compare genotyping performance with SVLearn. The software included in the comparison is [Paragraph](https://github.com/Illumina/paragraph/releases/tag/v2.4a), [GraphTyper2](https://github.com/DecodeGenetics/graphtyper/releases/tag/v2.7.5), [BayesTyper](https://github.com/bioinformatics-centre/BayesTyper/releases/tag/v1.5), and [SVTyper](https://github.com/hall-lab/svtyper/releases/tag/v0.7.1).
 
 ***
 
